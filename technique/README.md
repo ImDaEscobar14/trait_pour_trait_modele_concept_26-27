@@ -22,9 +22,9 @@
 
 ## Logiciels
 - Godot 4.7
-- Github
-- Photoshop
-- FL studio 
+- GitHub
+- Adobe Photoshop
+- FL Studio 
 
 ## Synoptique
 
@@ -75,8 +75,8 @@ Plans d'implantation 2D et 3D
 | 13 | Câbles d'alimentation | 7 | 0,00 $ | Fournis |
 | 14 | Câbles Ethernet | 5 | 0,00 $ | Fournis |
 | 15 | Rouleau de ruban adhésif coloré | 1 | 11,99 $ | [Amazon](https://www.amazon.ca/Anterat-Colorful-Painters-Decorative-Color-Coding/dp/B0BYTQSQ17) |
-| 16 | Pupitres pour tablettes et laptops | 2 | 299.95 $ | [Amazon](https://www.amazon.ca/Anterat-Colorful-Painters-Decorative-Color-Coding/dp/B0BYTQSQ17) |
-| | | | **Total : 635,95$** | |
+| 16 | Pupitres pour tablettes et laptops | 2 | 299.95 $ | [Global Industrial](https://fr.globalindustrial.ca/p/mobile-lectern-mahogany-finish-2) |
+| | | | **Total : 1225,89$** | |
 
 ---
 
