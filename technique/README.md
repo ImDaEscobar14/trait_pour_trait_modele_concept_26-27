@@ -10,6 +10,8 @@
 
 ## Synoptique
 
+![](./Synoptique.png)
+
 ## Plans
 
 ### Vue de face                 
